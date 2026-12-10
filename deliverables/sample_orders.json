@@ -1,0 +1,21 @@
+{
+  "input": "sample_orders.csv",
+  "delimiter_detected": ",",
+  "rows_in": 8,
+  "rows_out": 4,
+  "columns_out": 8,
+  "empty_rows_dropped": 2,
+  "duplicate_header_rows_dropped": 1,
+  "column_types": {
+    "Order": "text",
+    "Date": "date",
+    "Item": "text",
+    "Qty": "num",
+    "Unit Price": "num",
+    "Total": "num",
+    "Tax": "pct",
+    "Status": "text"
+  },
+  "output": "./sample_orders.xlsx",
+  "delimiter_used": ","
+}
